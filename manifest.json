@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Office Hours Calculator",
+  "version": "1.0",
+  "description": "Attendance থেকে গড় কর্মঘণ্টা হিসাব করে",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}

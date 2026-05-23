@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Office Hours</title>
+  <style>
+    body {
+      font-family: "Segoe UI Emoji", "Segoe UI", Arial, sans-serif;
+      padding: 16px;
+      width: 300px;
+      background: #f9f9f9;
+    }
+    h2 {
+      color: #333;
+      margin-bottom: 12px;
+      font-size: 18px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #dde3ff;
+      border-radius: 10px;
+      padding: 14px;
+      margin: 8px 0;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    }
+    .avg {
+      font-size: 28px;
+      font-weight: bold;
+      color: #4a6cf7;
+    }
+    .label {
+      font-size: 13px;
+      color: #777;
+      margin-top: 4px;
+    }
+    .info {
+      font-size: 14px;
+      color: #444;
+      margin: 4px 0;
+    }
+    button {
+      background: #4a6cf7;
+      color: white;
+      border: none;
+      padding: 11px;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+      font-size: 15px;
+    }
+    button:hover { background: #3a5ce5; }
+    #error {
+      color: red;
+      font-size: 13px;
+      margin-top: 10px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h2>Office Hours Calculator</h2>
+  <button id="calcBtn">Calculate Average Hours</button>
+  <div id="result"></div>
+  <div id="error"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
